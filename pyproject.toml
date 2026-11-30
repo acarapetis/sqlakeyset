@@ -66,6 +66,7 @@ conflicts = [[
     { group = "sqla20" },
     { group = "sqla21" },
 ]]
+no-build-package = ["psycopg2-binary"]
 
 [tool.uv.sources]
 sqlbag = { git = "https://github.com/acarapetis/sqlbag.git", rev = "0a97a185070228b43cb86181e5df8051f46ebc86" }
